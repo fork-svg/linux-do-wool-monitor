@@ -1088,8 +1088,72 @@
       "likes": 0,
       "created_at": "2026-11-29T11:28:05.574763+00:00",
       "source": "telegram"
+    },
+    {
+      "title": "雪花公益 开源计划扶持",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "迷人的uu ( @mrduu ) 在 雪花公益 开源计划扶持 中发帖 如果你有开源项目 但是制作项目缺少token 告诉我你的项目 以及制作周期 如果我认为有希望 或者说我喜欢的 我会给你公益站账号 加上足矣完成项目的余额 注意：提交项目需包含完整的项目概念或成品github链接 若有兴趣 可私信我 或者在这个帖子下留言并@我 我看见会回复 还有 尽可能用聊天 不要用私信 谢谢各位",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-11-29T19:29:58.346344+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "如果不是看站内，我都不知道 Muse 能生成视频",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "Andy ( @Anliways ) 在 如果不是看站内，我都不知道 Muse 能生成视频。 中发帖 [2e4587c1-9fd4-4646-a169-56974d16ed95] 每周免费额度已上限，还有310亿词元，用过小豆、灵光之类的了，最终还是感觉它最好用。 [image] 用来改改GitHub仓库的代码挺好的，情绪价值也拉满了。",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-11-29T19:29:58.346470+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "总结一下尝试反重力二维码验证能过的方式",
+      "url": "",
+      "models": [],
+      "urls": [
+        "https://shell.cloud.google.com/"
+      ],
+      "keys": [],
+      "description": "Reisen 在 总结一下尝试反重力二维码验证能过的方式 中发帖 包括站内看到的和我自己实践的： 1.iPhone手机下载google，油管，用google来扫码会跳转油管登陆，验证即可 2.挂香港节点然后一直roll直到roll出852开头的,大陆手机号能发送短信验证 3.https://shell.cloud.google.com/ 这个同样需要验证但是会松一点，而且验证是和反重力等google旗下应用互通的，我有两个号都弹出了可以通过添加手机号收验证码的形式，但是也出现了一些手机号填进去依旧需要扫验证码（我自己实测大陆手机号都可以，但是好像只能绑一次，用了DITO的菲律宾手机号仍然需要扫",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-11-29T19:29:58.346600+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "Google AI Pro 能用一台2核8G云电脑",
+      "url": "",
+      "models": [
+        "Gemini"
+      ],
+      "urls": [],
+      "keys": [],
+      "description": "Yifeng Lau 在 Google AI Pro 能用一台2核8G云电脑 中发帖 刚发现 Gemini 有这个隐藏福利，打开一个开关就能用 操作步骤： ①网页端登录Gemini。 ②点击左下角「设置」，进入 Task settings。 ③找到「Network access for remote computer」，打开远程电脑联网权限。 ④返回聊天页面，将对话模式切换为 Task。 ⑤直接让 Gemini 执行 Linux 命令，查看机器配置、测试网速。 目前测试出来的配置： 2核CPU、8GB内存 Debian 12 系统 美国网络出口 Google、GitHub 正常访问 跑脚本、测",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-11-29T19:29:58.346828+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "GLM编程计划似乎可以免费调用付费服务了？",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "qiao_1 ( @Qiao_Qiao ) 在 GLM编程计划似乎可以免费调用付费服务了？ 中发帖 GLM编程计划在ZCode里似乎可以免费调用一些付费工具或服务，我今天刚发现 付费服务在插件市场里可以安装，在名称旁边会有个金色的编程计划，像这样 [image] 我试了一下没想到居然真的能调用并生成视频，我账户里应该是没有额度什么的，应该只有Coding Plan Max？",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-11-29T19:29:58.346962+00:00",
+      "source": "telegram"
     }
   ],
-  "last_update": "2026-11-29T11:28:05.575123+00:00",
-  "total_fetched": 88
+  "last_update": "2026-11-29T19:29:58.347006+00:00",
+  "total_fetched": 93
 }
