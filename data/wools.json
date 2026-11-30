@@ -1166,8 +1166,60 @@
       "likes": 0,
       "created_at": "2026-11-30T01:35:03.246375+00:00",
       "source": "telegram"
+    },
+    {
+      "title": "GPT还有两张重置卡到期了，都没心情蹬",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "zgzgz ( @lldx ) 在 GPT还有两张重置卡到期了，都没心情蹬 中发帖 GPT还有两张重置卡到期了，最近沉迷于Gemini，tibo送的没心情蹬了",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-11-30T10:59:24.051520+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "Day2 | Jie API 每日福利",
+      "url": "",
+      "models": [],
+      "urls": [
+        "https://api.xiaonbai.top/"
+      ],
+      "keys": [
+        "c2stNWVmN2RhM2M5YWY2ZjJhODMzMjg5MDBhYTJlMTE1MTZiMDc0YWRjZDRiMmQ5YWIwYmUzNjQyZjQ5YjcwNzI3YQ"
+      ],
+      "description": "@fisco 在 Day2 | Jie API 每日福利 中发帖 ✨ image2.6 生图模型｜每日额度：100 张 (0.01/张) 接口地址：https://api.xiaonbai.top/ API Key：c2stNWVmN2RhM2M5YWY2ZjJhODMzMjg5MDBhYTJlMTE1MTZiMDc0YWRjZDRiMmQ5YWIwYmUzNjQyZjQ5YjcwNzI3YQ==(base64解码) 📌 说明 模型：image2.6 每日免费生图额度：100 张 聚合中转，一键调用 AI 生图接口",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-11-30T10:59:24.051633+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "【开源推广】CloudHub：自己搭的私有网盘，文件在浏览器里加密完再上传，服务器看不到明文",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "@HQYYK 在 【开源推广】CloudHub：自己搭的私有网盘，文件在浏览器里加密完再上传，服务器看不到明文 中发帖 从 &lt;span class=&quot;hashtag-icon-placeholder&quot;&gt;&lt;/span&gt;开发调优&lt;/span&gt; 到 &lt;span class=&quot;hashtag-icon-placeholder&quot;&gt;&lt;/span&gt;福利羊毛&lt;/span&gt;",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-11-30T10:59:24.051771+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "[Emrank 公益站] 最近的一些更新和新增模型",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "@unsafe 在 [Emrank 公益站] 最近的一些更新和新增模型 中发帖 本帖使用社区公益推广，符合推广要求。我申明并遵循社区要求的以下内容： 我的项目是免费使用的，无收费（变相收费、赞助）部分： 是 我的帖子已经打上 &lt;span class=&quot;hashtag-icon-placeholder&quot;&gt;&lt;/span&gt;公益推广&lt;/span&gt; 标签： 是 我的项目属于个人项目，与公司或商业机构无关： 是 我的项目不存在QQ、TG等群组引流： 是 我的项目不存在非运营必要的网站引流： 是 我的项目不存在为他人推广、AFF： 是 我的项目无关联的",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-11-30T10:59:24.051988+00:00",
+      "source": "telegram"
     }
   ],
-  "last_update": "2026-11-30T01:35:03.246549+00:00",
-  "total_fetched": 94
+  "last_update": "2026-11-30T10:59:24.052056+00:00",
+  "total_fetched": 98
 }
