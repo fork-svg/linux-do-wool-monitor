@@ -1152,8 +1152,22 @@
       "likes": 0,
       "created_at": "2026-11-29T19:29:58.346962+00:00",
       "source": "telegram"
+    },
+    {
+      "title": "豆包邀请电脑端新用户，送咖啡，还有1000积分免费送",
+      "url": "",
+      "models": [],
+      "urls": [
+        "https://www.doubao.com/pc/desktop-fission/pro-trial/invited?inviteCode=MMdGpMpUln"
+      ],
+      "keys": [],
+      "description": "大鹏一日同风起，扶摇直上九万里 ( @user1620 ) 在 豆包邀请电脑端新用户，送咖啡，还有1000积分免费送 中发帖 [image] 邀请你一起免费喝咖啡 ☕ 用电脑打开我的邀请链接，首次下载、登录以及体验豆包电脑版，咱俩各得 1 张瑞幸咖啡券 👉 https://www.doubao.com/pc/desktop-fission/pro-trial/invited?inviteCode=MMdGpMpUln",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-11-30T01:35:03.246375+00:00",
+      "source": "telegram"
     }
   ],
-  "last_update": "2026-11-29T19:29:58.347006+00:00",
-  "total_fetched": 93
+  "last_update": "2026-11-30T01:35:03.246549+00:00",
+  "total_fetched": 94
 }
