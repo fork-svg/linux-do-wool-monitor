@@ -1268,8 +1268,34 @@
       "likes": 0,
       "created_at": "2026-11-30T23:59:45.506068+00:00",
       "source": "telegram"
+    },
+    {
+      "title": "硅基流动 Xing4.1-Preview 限时免费活动",
+      "url": "",
+      "models": [],
+      "urls": [
+        "https://api.siliconflow.cn/v1"
+      ],
+      "keys": [],
+      "description": "dianb 在 硅基流动 Xing4.1-Preview 限时免费活动 中发帖 模型 ID：XingChenAGI/Xing4.1-Preview API 地址：https://api.siliconflow.cn/v1 Xing4.1-Preview采用MoE混合专家架构、总参数285B、单次推理激活17B，在全国产算力+国产框架上完成训练，专为代码编程与长程复杂 Agent 任务打造，可应用于智能体协同办公、PPT 生成、代码开发等生产力场景，推动大模型由“信息生成工具”向“生产力工具”演进。 [img_v3_0217v_ef3aaa61-a5b4-48c0-aa6c-6f3070accd",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-01T15:50:19.939431+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "即梦这68最低配会员，生成视频数量怕是没豆包免费的多",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "Neptune ( @Neptune1 ) 在 即梦这68最低配会员，生成视频数量怕是没豆包免费的多 中发帖 [image]",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-01T15:50:19.939497+00:00",
+      "source": "telegram"
     }
   ],
-  "last_update": "2026-11-30T23:59:45.506162+00:00",
-  "total_fetched": 102
+  "last_update": "2026-12-01T15:50:19.939808+00:00",
+  "total_fetched": 104
 }
