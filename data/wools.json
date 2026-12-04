@@ -1366,8 +1366,20 @@
       "likes": 0,
       "created_at": "2026-12-04T08:58:17.350078+00:00",
       "source": "telegram"
+    },
+    {
+      "title": "刚刚开通了Google AI Pro，有没有哪个帖子详细介绍有哪些福利，怎么用的",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "liucode 在 刚刚开通了Google AI Pro，有没有哪个帖子详细介绍有哪些福利，怎么用的 中发帖 经历了3次重试，总算是开通了学生优惠的。有没有帖子介绍这个会员有哪些福利怎么用的，最大化的利用起来，在站里直接搜没搜到 [img_v3_02183_6ca08bf1-e64a-4464-9d12-612f63138b8g]",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-04T17:49:43.398889+00:00",
+      "source": "telegram"
     }
   ],
-  "last_update": "2026-12-04T08:58:17.350429+00:00",
-  "total_fetched": 110
+  "last_update": "2026-12-04T17:49:43.399136+00:00",
+  "total_fetched": 111
 }
