@@ -1354,8 +1354,20 @@
       "likes": 0,
       "created_at": "2026-12-03T16:16:35.875487+00:00",
       "source": "telegram"
+    },
+    {
+      "title": "一东话费5块",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "@Renmant 在 一东话费5块 中发帖 移动话费到账5元，免费，混个帖子，需要接一个码，需要的dd私我 [IMG_2721]",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-04T08:58:17.350078+00:00",
+      "source": "telegram"
     }
   ],
-  "last_update": "2026-12-03T16:16:35.875600+00:00",
-  "total_fetched": 109
+  "last_update": "2026-12-04T08:58:17.350429+00:00",
+  "total_fetched": 110
 }
