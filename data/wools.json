@@ -1390,8 +1390,44 @@
       "likes": 0,
       "created_at": "2026-12-05T00:37:20.877843+00:00",
       "source": "telegram"
+    },
+    {
+      "title": "感觉ADHD好有意思",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "JiangRuofu 在 感觉ADHD好有意思 中发帖 我于2026年初给自己确诊为ADHD，目前病情稳定，有的时候会总结复盘一下发病症状。 目前我觉得自己最明显的一个表现就是 每天会干很多事情，但是都不是一开始想要干的事，而是从一开始的目标发散衍伸出去的分支。 比如说刚刚我刷到了minimax m4的Paper，想要精读一下，问了问muse，它推荐我用notebook lm。然后我就发现目前自建节点的落地机被送中了，然后我就去折腾分流，把Google系产品分流到了hk线路机上，Gemini啥的可访问了，但是notebook lm因为还没开放给hk地区。故又去骚扰muse，让他帮我测试刚薅到的",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-05T17:43:35.025566+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "Minimax M4 YES！周末签到送重置卡",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "Lyo ( @lzskyline ) 在 Minimax M4 YES！周末签到送重置卡 中发帖 已经开了订阅的佬友记得去签到，我周六日签完到都获得重置卡了，又能爽蹬了。 虽然定价是贵了点，但感觉能力是真的领先国模了（虽然偶尔还是有雷霆大思考的瑕疵，但瑕不掩瑜），算上重置卡之后其实挺划算的……速度比kimi快，前端能力接近八成的opus5.5，基本跟neon能打得有来有回。 [image]",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-05T17:43:35.025676+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "MiniMax 官方福利第一弹",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "@YeJingyu 在 MiniMax 官方福利第一弹 中发帖 从【MiniMax 官方福利第一弹】庆祝 M4 发布，抽 100 位佬友送 M Plan Go 月卡继续讨论： 之前国赛用h3打了个国二，有点期待文本模型m4怎么样",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-05T17:43:35.026016+00:00",
+      "source": "telegram"
     }
   ],
-  "last_update": "2026-12-05T08:45:48.188620+00:00",
-  "total_fetched": 112
+  "last_update": "2026-12-05T17:43:35.026077+00:00",
+  "total_fetched": 115
 }
