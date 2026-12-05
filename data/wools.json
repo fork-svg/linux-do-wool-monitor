@@ -1426,8 +1426,20 @@
       "likes": 0,
       "created_at": "2026-12-05T17:43:35.026016+00:00",
       "source": "telegram"
+    },
+    {
+      "title": "操作失误 订阅之后申请退款 ，play显示已经退款，但是邮件发送不给退款",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "子子目 ( @subisl ) 在 操作失误 订阅之后申请退款 ，play显示已经退款，但是邮件发送不给退款 中发帖 有没有佬知道到底退没退 [image] [image]",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-05T23:48:29.664560+00:00",
+      "source": "telegram"
     }
   ],
-  "last_update": "2026-12-05T17:43:35.026077+00:00",
-  "total_fetched": 115
+  "last_update": "2026-12-05T23:48:29.664831+00:00",
+  "total_fetched": 116
 }
