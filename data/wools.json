@@ -1550,8 +1550,32 @@
       "likes": 0,
       "created_at": "2026-12-07T03:43:52.426266+00:00",
       "source": "telegram"
+    },
+    {
+      "title": "续接后续Muse自动审批",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "dompling 🇨🇳 ( @dompling ) 在 续接后续Muse自动审批 中发帖 因为 Muse 已经在本机拦截了 muse.ai 的相关域名，所以暂时不能做到本机不依赖其他的实现自动审批。 所以得需要配置代理，用代理针对 Muse.ai 审批。因为相关的 skill 在上面的帖子已经教过怎么安装了这里再详细总结一下步骤。 配置好账号密码，原本 Muse 会限制 muse.ai 访问（403），但是可以准备一个代理节点，bytehola/muse-guardian 支持 MUSE_PROXY 这个代理访问，配置好之后可以让 Hermes 去测试一下自动审批。 如果有卡着的步骤可以发出来",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-07T14:38:30.444887+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "26届迷茫闲聊",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "iic X ( @Xiic ) 在 26届迷茫闲聊 中发帖 26届，年初做毕设，接触到了trae，对ai有了兴趣，到了三月份家里帮忙找了个实习，没干什么活，这段时间就在工位上玩ai自嗨，各种渠道薅羊毛，小米的token，codex的日抛，codebuddy海外版的羊毛，然后做一些小工具，本专业（物联网工程）的内容什么都不会，后面看agent感觉不错，就开始学知识库，记忆等等agent的内容，6月毕业了，在家里玩了两个月，9月出来找工作，发现agent变得需要全栈的能力了，自己的能力不行，后面发现boss有了新的岗位FDE，鱼龙混杂的，感觉可以试试水，找了两个月，入职了一家电商外贸公司，开头想着",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-07T14:38:30.445202+00:00",
+      "source": "telegram"
     }
   ],
-  "last_update": "2026-12-07T03:43:52.426425+00:00",
-  "total_fetched": 125
+  "last_update": "2026-12-07T14:38:30.445351+00:00",
+  "total_fetched": 127
 }
