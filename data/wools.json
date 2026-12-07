@@ -1524,8 +1524,34 @@
       "likes": 0,
       "created_at": "2026-12-06T22:26:20.156425+00:00",
       "source": "telegram"
+    },
+    {
+      "title": "gpt生图free",
+      "url": "",
+      "models": [],
+      "urls": [
+        "https://gpt4c.552500.xyz"
+      ],
+      "keys": [],
+      "description": "十七是大肥猫 ( @haodahao ) 在 gpt生图free 中发帖 站点地址：https://gpt4c.552500.xyz 单key：额度为对话50次+50次生图（支持api调用）限制并发4 支持模型：2.5系列、2.6系列（支持png、gif、svg等） 白嫖的容器维护了，上一次发的被迫停止了，key也没了 😅 昨日领的可带key领取的截图，私聊我，换新key [image] 重新弄了一个荷兰的Amsterdam+cf隧道，使用外网效果更好一些 目前总额度2k左右，正在往里面加号池，最终额度预计5k+",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-07T03:43:52.426084+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "话说大家都订阅了多少AI工具呀，我做设计的，订阅了即梦，两个Gemini pro ，一个GPT pl",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "Chance Malin 在 话说大家都订阅了多少AI工具呀，我做设计的，订阅了即梦，两个Gemini pro ，一个GPT plus 中发帖 从 &lt;span class=&quot;hashtag-icon-placeholder&quot;&gt;&lt;/span&gt;福利羊毛&lt;/span&gt; 到 &lt;span class=&quot;hashtag-icon-placeholder&quot;&gt;&lt;/span&gt;搞七捻三&lt;/span&gt;",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-07T03:43:52.426266+00:00",
+      "source": "telegram"
     }
   ],
-  "last_update": "2026-12-06T22:26:20.156643+00:00",
-  "total_fetched": 123
+  "last_update": "2026-12-07T03:43:52.426425+00:00",
+  "total_fetched": 125
 }
