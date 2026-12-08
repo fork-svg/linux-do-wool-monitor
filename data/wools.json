@@ -1574,8 +1574,20 @@
       "likes": 0,
       "created_at": "2026-12-07T14:38:30.445202+00:00",
       "source": "telegram"
+    },
+    {
+      "title": "有没有哪个中转可以用minmax m4模型呀",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "白泽 ( @Trinix ) 在 有没有哪个中转可以用minmax m4模型呀。 中发帖 从 &lt;span class=&quot;hashtag-icon-placeholder&quot;&gt;&lt;/span&gt;福利羊毛&lt;/span&gt; 到 &lt;span class=&quot;hashtag-icon-placeholder&quot;&gt;&lt;/span&gt;搞七捻三&lt;/span&gt;",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-08T03:58:24.522129+00:00",
+      "source": "telegram"
     }
   ],
-  "last_update": "2026-12-07T14:38:30.445351+00:00",
-  "total_fetched": 127
+  "last_update": "2026-12-08T03:58:24.522466+00:00",
+  "total_fetched": 128
 }
