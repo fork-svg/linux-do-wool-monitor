@@ -1660,8 +1660,84 @@
       "likes": 0,
       "created_at": "2026-12-09T13:14:08.018994+00:00",
       "source": "telegram"
+    },
+    {
+      "title": "Qwen4跑在千元级显卡，效果挺不错",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "@Javaow 在 Qwen4跑在千元级显卡，效果挺不错 中发帖 cloudstudio.net 上有免费40多个小时的T4可以使用，可以按照我这个教程部署体验一下。 显卡：NVIDIA Tesla T4 16G显存 内存：32GB 还不错，确实达到能用地步 [image] [鹈鹕] 另外性能损失这块AI说可以忽略不记 [image] ▶ 部署文档-丢给AI",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-10T04:25:24.974270+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "【开源推广】或许你应该试试MuxRelay（轻量透明网关、自带隐私脱敏）",
+      "url": "",
+      "models": [],
+      "urls": [
+        "https://github.com/Gululu8023/muxrelay"
+      ],
+      "keys": [],
+      "description": "BlackRockShooter ( @Vergil ) 在 【开源推广】或许你应该试试MuxRelay（轻量透明网关、自带隐私脱敏） 中发帖 本帖使用社区开源推广，符合推广要求。我申明并遵循社区要求的以下内容： 我的帖子已经打上 &lt;span class=&quot;hashtag-icon-placeholder&quot;&gt;&lt;/span&gt;开源推广&lt;/span&gt; 标签： 是 我的开源项目完整开源，无未开源部分： 是 我的开源项目已链接认可 LINUX DO 社区： 是 我帖子内的项目介绍，AI生成、润色内容部分已截图发出： 是 以上选择我承诺是永久有效的，",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-10T04:25:24.974454+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "免费白嫖opus5.5 可以使用magpie反代,自己也试过",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "快乐追着我跑 ( @from1708 ) 在 免费白嫖opus5.5 可以使用magpie反代,自己也试过 中发帖 [image] 地址: [image] [image] [image]",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-10T04:25:24.974583+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "小米摄像头导致家里网络瘫痪",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "tuine 在 小米摄像头导致家里网络瘫痪 中发帖 有一次家里网络卡重启路由器后，再也上不去网。正好碰到出差，家里没人。 自己测试 找人去帮我搞，起初测试，发现直连光猫也没网，测试的时候很不稳定，有时候重启后能打开一下，还有一次发现ipv4的网站不能用，但是访问ipv6的就可以，还看了会B站。 一开始还怀疑是机房给我禁了，让联通工程师看了下连接也正常。后来那数据让AI分析了下： 光猫在 24 小时（86721秒）内 发送包数量高达 1.82 亿个。 光模块功率正常， ping光猫延时很不稳定，很多延时高，AI猜测光猫 CPU 满载/NAT 耗尽。 光猫是路由模式，双重 NAT叠加，断网重连风暴",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-10T04:25:24.974690+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "豆包给老师白送 6 个月会员",
+      "url": "",
+      "models": [],
+      "urls": [
+        "https://szb123.com/files/Doubao_Education.md"
+      ],
+      "keys": [],
+      "description": "@spidermanbaout 在 豆包给老师白送 6 个月会员 中发帖 活动页：豆包教师工作台 · 教师专属会员 活动时间 12 月 10 日到明年 1 月 31 日。一个账号、一个身份证号、一张教师资格证只能领一次，额度按月刷新。 教资模板 https://szb123.com/files/Doubao_Education.md 🥲",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-10T04:25:24.974763+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "豆包给老师送 6 个月会员",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "@spidermanbaout 在 豆包给老师送 6 个月会员 中发帖 活动页：豆包教师工作台 · 教师专属会员",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-10T04:25:24.974827+00:00",
+      "source": "telegram"
     }
   ],
-  "last_update": "2026-12-09T13:14:08.019408+00:00",
-  "total_fetched": 134
+  "last_update": "2026-12-10T04:25:24.974891+00:00",
+  "total_fetched": 140
 }
