@@ -1810,8 +1810,46 @@
       "likes": 0,
       "created_at": "2026-12-11T10:06:46.945222+00:00",
       "source": "telegram"
+    },
+    {
+      "title": "6.3 Astra 在 desktop 未更新，可以通过检查更新解决",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "@answerend42 在 6.3 Astra 在 desktop 未更新，可以通过检查更新解决 中发帖 [image] [image] cli 在更新后就有了，desktop 没有推送更新按钮，可以手动检查更新解决",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-12T03:35:52.841793+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "我一直在等待",
+      "url": "",
+      "models": [
+        "claude"
+      ],
+      "urls": [],
+      "keys": [],
+      "description": "Ava Cherry 在 我一直在等待 中发帖 论坛讨论的热点一直在变，从之前每天都看到 claude 防封 claude 记录，到后来各种薅google 大善人的羊毛，neno 这模型确实不烧心，现在这 gpt6.3astra 出来了又是提额度又是干 claude 的，曾几何时，我的 grok 大人也是风光无限啊，我一直在等，老马啊老马，我的年费订阅啊老马 🥲",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-12T03:35:52.842009+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "已飞升至三级",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "bewater ( @aobenguoke ) 在 已飞升至三级 中发帖 之前注册的青春版账号现在活跃等级三级了，有没有佬知道能多点啥功能比之前，我只知道公益站好像是用不了",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-12T03:35:52.842381+00:00",
+      "source": "telegram"
     }
   ],
-  "last_update": "2026-12-11T10:06:46.945366+00:00",
-  "total_fetched": 146
+  "last_update": "2026-12-12T03:35:52.842766+00:00",
+  "total_fetched": 149
 }
