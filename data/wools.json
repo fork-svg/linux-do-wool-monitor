@@ -1860,8 +1860,60 @@
       "likes": 0,
       "created_at": "2026-12-12T19:16:01.837437+00:00",
       "source": "telegram"
+    },
+    {
+      "title": "讲讲0 成本开通 Infini 虚拟卡，丝滑拿下 ChatGPT Team 首月免费",
+      "url": "",
+      "models": [
+        "Claude"
+      ],
+      "urls": [],
+      "keys": [],
+      "description": "@john233 在 讲讲0 成本开通 Infini 虚拟卡，丝滑拿下 ChatGPT Team 首月免费 中发帖 近不少小伙伴在订阅 ChatGPT Plus、Team 或者 Claude 等海外 AI 工具时，经常遇到国内银行卡被拒、虚拟卡开卡费太贵，或者卡在 KYC（实名认证）和地址证明（POA）这一步。 今天分享一个我刚实测通过的保姆级路子：用 Infini 虚拟卡，0 开卡成本，直接过审并成功绑定 ChatGPT Team 免费/首月体验。 整个流程非常丝滑，把关键步骤和避坑细节整理出来供大家参考。 [image.png] 一、 核心痛点解决：国内如何秒过 Infini 认证？ 注册",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-13T23:59:12.758594+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "做了个免费AI模型雷达：每天自动扫 OpenRouter + OpenCode，哪些免费、哪些刚下架",
+      "url": "",
+      "models": [],
+      "urls": [
+        "https://free-ai-radar-flame.vercel.app"
+      ],
+      "keys": [],
+      "description": "threely 在 做了个免费AI模型雷达：每天自动扫 OpenRouter + OpenCode，哪些免费、哪些刚下架、哪些真的能调 中发帖 免费模型今天有、明天没，手动刷目录太累。我把自己一直在跑的每日扫描做成了公开页，今天（12 月 13 日）是 25 个免费模型、其中 12 个实测可路由调用： 免费模型清单：OpenRouter :free + OpenCode Zen 免费模型，每天北京时间 08:30 自动更新 「可路由调用」标注：进本地路由实测名单的才标，不是只看目录写着 free；OpenCode 专用的单独标出来（只能在客户端里用，走不了 API） 增减动态带日期：比如 12",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-13T23:59:12.758839+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "GPT-6.3 Astra 免费&#036;300额度！！",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "真一 ( @10086 .11) 在 GPT-6.3 Astra 免费&#036;300额度！！ 中发帖 大羊毛！！真的是大羊毛！！！ GPT-6.3 Astra 免费额度！！ Jarvis 公益站下血本拉新了！！！ 邮箱注册，不用邀请码 首签 &#036;300！！用到一定额度再反！ 新站真下血本啊！！！ 前三天每天再送 &#036;100 muse直接薅，不过只支持codex调用！",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-13T23:59:12.758922+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "Tibo送pro",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "张杨 ( @zhangyang911102 ) 在 Tibo送pro 中发帖 [1000044701.jpg] 原帖链接：X 上的 Tibo：“If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra. I have 500 codes to hand out.” / X 有佬领到Tibo送的500个Pro 100会员吗 😳 😳",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-13T23:59:12.759048+00:00",
+      "source": "telegram"
     }
   ],
-  "last_update": "2026-12-13T08:04:42.285496+00:00",
-  "total_fetched": 150
+  "last_update": "2026-12-13T23:59:12.759203+00:00",
+  "total_fetched": 154
 }
