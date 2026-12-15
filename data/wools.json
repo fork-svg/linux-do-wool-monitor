@@ -1912,8 +1912,46 @@
       "likes": 0,
       "created_at": "2026-12-13T23:59:12.759048+00:00",
       "source": "telegram"
+    },
+    {
+      "title": "港澳解禁后，港号低价上车谷歌Google AI 的几个野路子和正经路子",
+      "url": "",
+      "models": [
+        "Gemini"
+      ],
+      "urls": [],
+      "keys": [],
+      "description": "google.sale 在 港澳解禁后，港号低价上车谷歌Google AI 的几个野路子和正经路子 中发帖 佬们好，摸鱼水一贴。 之前香港个人谷歌号用 Gemini 必须都得切美区、新加坡节点，付款还得搞美卡。好在从今年港区正式放开 Google AI 订阅，加上前几天连 Antigravity 把港澳放进支持名单里了，港号总算支棱起来了。 看版里还有不少佬友在问港号怎么低价搞 Google AI，刚好我自己前阵子把几个路子都踩了一遍，给佬们做个整理。 先放省流结论： 1.主号求稳怕封的：直接港区年付拉 6 人家庭车，性价比其实比瞎折腾跨区高。 2.没开过会员的白号/新号：先去蹲一波 0 元试",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-15T11:08:53.148216+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "有没有佬友拿到了Typora 2.0？",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "Leo Lee ( @lqy_learning ) 在 有没有佬友拿到了Typora 2.0？ 中发帖 据说现在beta已经给一些人推送了，之前买了typora，我也填了邮件，但是也没收到。估计是用的不够多（？）或者买的时间太晚了（？） 大家都是啥情况啊？",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-15T11:08:53.148379+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "workbuddy国际版给的DeepSeek免费额度还不如混元4呢",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "@JDyimeng 在 workbuddy国际版给的DeepSeek免费额度还不如混元4呢 中发帖 一共三个话题,做了个鹈鹕,叫他介绍magpie,然后整了一下pi,接了公益贴的api 然后修修补补,没搞20分钟直接寄",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-15T11:08:53.148468+00:00",
+      "source": "telegram"
     }
   ],
-  "last_update": "2026-12-14T13:47:23.571541+00:00",
-  "total_fetched": 154
+  "last_update": "2026-12-15T11:08:53.148529+00:00",
+  "total_fetched": 157
 }
