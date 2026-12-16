@@ -2012,8 +2012,59 @@
       "likes": 0,
       "created_at": "2026-12-16T16:13:15.501010+00:00",
       "source": "telegram"
+    },
+    {
+      "title": "半夜emo睡不着，水了一些群和社区，忽然发现很多人同样如此",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "Ren ( @bc0210 ) 在 半夜emo睡不着，水了一些群和社区，忽然发现很多人同样如此 中发帖 把我QQ空间的说说搬一下吧： 睡不着，水了一些群和社区，看见了一些人： 有人这两周要赶合作课题，还得替导师分担一部分工作，讨论班和会议也接连排上了，眼看月底要考两门，连复习微分流形都得挤时间，为能不能做完，做好这些而忧虑。 有人国赛失利，没能保送本科。但是专升本又只剩三个月，复习还没跟上，还只有一次机会，又不知道以后能做什么、怎么挣钱，为能不能考上本科、以后靠什么谋生而焦虑。 有人看似有许多路可走，细想之下却觉可行的寥寥，便为下一步该往何处去而踌躇。 人生百态，却同是天涯沦落人…… 这是第二",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-16T23:09:54.206924+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "我又没抢到 DMIT 服务器，写了个小工具",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "不语 ( @user2242 ) 在 我又没抢到 DMIT 服务器，写了个小工具 中发帖 本帖使用社区公益推广，符合推广要求。我申明并遵循社区要求的以下内容： 我的项目是免费使用的，无收费（变相收费、赞助）部分： 是 我的帖子已经打上 &lt;span class=&quot;hashtag-icon-placeholder&quot;&gt;&lt;/span&gt;公益推广&lt;/span&gt; 标签： 是 我的项目属于个人项目，与公司或商业机构无关： 是 我的项目不存在QQ、TG等群组引流： 是 我的项目不存在非运营必要的网站引流： 是 我的项目不存在为他人推广、AFF： 是 我的项",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-16T23:09:54.207088+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "在这一刻，我觉得我是个天才",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "Jerry Hou 在 在这一刻，我觉得我是个天才。 中发帖 从 &lt;span class=&quot;hashtag-icon-placeholder&quot;&gt;&lt;/span&gt;福利羊毛&lt;/span&gt; 到 &lt;span class=&quot;hashtag-icon-placeholder&quot;&gt;&lt;/span&gt;开发调优&lt;/span&gt;",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-16T23:09:54.207272+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "大家是如何白嫖ai额度的，哪个模型最好用",
+      "url": "",
+      "models": [
+        "gemini",
+        "DeepSeek"
+      ],
+      "urls": [],
+      "keys": [],
+      "description": "@hzx2185 在 大家是如何白嫖ai额度的，哪个模型最好用 中发帖 最近主要用gpt 6.3 astra，gemini neon，DeepSeek 4.1 flash 1214。 买了google pro不够用时候就用hub.linux.do。 还有workbuddy，trae这些新账号免费额度，偶尔也会白嫖一下公益站。 总体感觉花钱的最快最好用，越是免费越慢效果越差。 所以想问一下比较好，又比较便宜的渠道都有哪些？最好是官方的，第三方中转感觉不太稳定，而且还慢。 我愿意花少量钱，但不愿意花太多，比不上其他大佬，一订阅就是好几百一个月的。",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-16T23:09:54.207434+00:00",
+      "source": "telegram"
     }
   ],
-  "last_update": "2026-12-16T16:13:15.501068+00:00",
-  "total_fetched": 162
+  "last_update": "2026-12-16T23:09:54.207550+00:00",
+  "total_fetched": 166
 }
