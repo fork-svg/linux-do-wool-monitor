@@ -1950,8 +1950,70 @@
       "likes": 0,
       "created_at": "2026-12-15T11:08:53.148468+00:00",
       "source": "telegram"
+    },
+    {
+      "title": "【Lindo鸿蒙Next】Linux Do 鸿蒙Next客户端 APPTest 审核中【预约名额】",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "Jedilus 在 【Lindo鸿蒙Next】Linux Do 鸿蒙Next客户端 APPTest 审核中【预约名额】 中发帖 主贴 【开源推广 Lindo】Linux do 安卓端！PC 端！终于可以和大家见面了！！ 关于内测邀请 本来想的是走github release 佬友们自己安装，但是发现整个链路实在繁琐，包括后续更新版本也很麻烦，因为目前 Lindo 的更新迭代速度比较快，所以再三考虑，直接走官方的审核，走 AppTest 和 App Gallery 测试邀请。 进展： 收个版本已经推送了正在最后的审核中，审核通过后可以通过邀请链接或者添加测试人员的方式进行测试安装，安装和更新都会",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-16T16:13:15.500571+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "Muse Windows电脑版发布了，安装要改地区，顺便让它操作电脑发这篇帖",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "@YuTao 在 Muse Windows电脑版发布了，安装要改地区，顺便让它操作电脑发这篇帖 中发帖 昨天（12月15日）Muse 的 Windows 电脑版上架微软商店了，免费下载，Windows 10（2004 版以后）和 Windows 11 都能装。 国内微软商店直接搜会碰到地区限制，安装 Muse 需要先改地区：设置 → 时间和语言 → 语言和区域 → 国家或地区，改成美国（或者香港、新加坡，这些都在 Muse 的可用名单里）。改完把微软商店完全关掉重开，再下载就行，显示语言和时区不用动。 装上登录后，这台电脑就和 Muse 配对了。它能直接操作电脑上的软件和窗口，用浏览器里已经登",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-16T16:13:15.500759+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "muse视频模型用的谁的？怎么那么真实？",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "@Z17 在 muse视频模型用的谁的？怎么那么真实？ 中发帖 从 &lt;span class=&quot;hashtag-icon-placeholder&quot;&gt;&lt;/span&gt;福利羊毛&lt;/span&gt; 到 &lt;span class=&quot;hashtag-icon-placeholder&quot;&gt;&lt;/span&gt;搞七捻三&lt;/span&gt;",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-16T16:13:15.500843+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "Gemini Pro 的反重力羊毛还有路径可以薅不",
+      "url": "",
+      "models": [
+        "Gemini Pro"
+      ],
+      "urls": [],
+      "keys": [],
+      "description": "@yokeagoni 在 Gemini Pro 的反重力羊毛还有路径可以薅不 中发帖 佬们，Gemini Pro 的反重力羊毛还有路径可以薅不",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-16T16:13:15.500874+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "muse额度使用情况",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "与晚安道别 ( @Arturia169 ) 在 muse额度使用情况 中发帖 [image] 不久之前注册了muse并用机器人刷到了30B，有没有佬测试对比过周限额的100%是大概多少B的token呢？我问了muse他说免费版的周限额大概就是1B",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-16T16:13:15.501010+00:00",
+      "source": "telegram"
     }
   ],
-  "last_update": "2026-12-16T05:08:39.404509+00:00",
-  "total_fetched": 157
+  "last_update": "2026-12-16T16:13:15.501068+00:00",
+  "total_fetched": 162
 }
