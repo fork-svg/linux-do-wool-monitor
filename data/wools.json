@@ -2075,8 +2075,20 @@
       "likes": 0,
       "created_at": "2026-12-17T03:24:15.865952+00:00",
       "source": "telegram"
+    },
+    {
+      "title": "AI 能用来做什么？",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "qq124415 ( @qq1244 ) 在 AI 能用来做什么？ 中发帖 现在手头上的token，仅自用来说，除了claude-fable基本是用不完的，除了画鹈鹕，解析马赛克和拿token去薅羊毛之外都不知道做什么。。。 现在外模都用不完，ds都已经丢到vps上部署的bot去自动签到了。 （都是我自己的订阅，开站肯定是不够的）",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-17T10:17:24.578594+00:00",
+      "source": "telegram"
     }
   ],
-  "last_update": "2026-12-17T03:24:15.866133+00:00",
-  "total_fetched": 167
+  "last_update": "2026-12-17T10:17:24.578814+00:00",
+  "total_fetched": 168
 }
