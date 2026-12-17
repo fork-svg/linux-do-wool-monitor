@@ -2123,8 +2123,20 @@
       "likes": 0,
       "created_at": "2026-12-17T16:47:36.618074+00:00",
       "source": "telegram"
+    },
+    {
+      "title": "muse疑似全面推送语音通话",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "安静的午后 ( @githubgo ) 在 muse疑似全面推送语音通话 中发帖 我的一个老号突然有语音了，还以为是灰度到了，倒是发现另一个新号也有了，而且那个新号还没有邮箱但也有语音通话了。",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-17T20:55:45.501415+00:00",
+      "source": "telegram"
     }
   ],
-  "last_update": "2026-12-17T16:47:36.618152+00:00",
-  "total_fetched": 171
+  "last_update": "2026-12-17T20:55:45.501657+00:00",
+  "total_fetched": 172
 }
