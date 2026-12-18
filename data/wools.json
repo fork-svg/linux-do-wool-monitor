@@ -2223,8 +2223,46 @@
       "likes": 0,
       "created_at": "2026-12-18T17:28:09.626868+00:00",
       "source": "telegram"
+    },
+    {
+      "title": "gemini team 跟前几天f1一样的，类似后付费",
+      "url": "",
+      "models": [
+        "gemini"
+      ],
+      "urls": [],
+      "keys": [],
+      "description": "@approachai 在 gemini team 跟前几天f1一样的，类似后付费 中发帖 所以能免费撸一个（其实我感觉能撸5个premium席位），不过这次好像是合法的。对team premium而言。 但对于workspace 的订阅，才是真后付费。",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-18T21:16:25.626912+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "google pro可以挂mapaie上面使用吗",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "@hzx2185 在 google pro可以挂mapaie上面使用吗 中发帖 我看有个google ai studio插件，web登录导入cookie。 我把免费账号挂上了，收费账号没敢挂",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-18T21:16:25.626975+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "一加15海外版免费领取3个月gemini pro有大佬研究吗",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "@cznorth 在 一加15海外版免费领取3个月gemini pro有大佬研究吗 中发帖 [Screenshot_2026-12-19-05-02-35-85_96b26121e545231a3c569311a54cda96] 如题，我手上是国行的一加不能领取，之前华硕的有脚本，我在想手机上有没有佬研究一下，毕竟一加15一堆root用户改机器码也方便",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-18T21:16:25.627073+00:00",
+      "source": "telegram"
     }
   ],
-  "last_update": "2026-12-18T17:28:09.627268+00:00",
-  "total_fetched": 179
+  "last_update": "2026-12-18T21:16:25.627144+00:00",
+  "total_fetched": 182
 }
