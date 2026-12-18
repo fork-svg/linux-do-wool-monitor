@@ -2171,8 +2171,22 @@
       "likes": 0,
       "created_at": "2026-12-18T05:44:12.868623+00:00",
       "source": "telegram"
+    },
+    {
+      "title": "Gemini computer use",
+      "url": "",
+      "models": [
+        "Gemini"
+      ],
+      "urls": [],
+      "keys": [],
+      "description": "Jasmin• Alpha Hunter ( @jasmin0828 ) 在 Gemini computer use 中发帖 将 Gemini mac 版 app 的语言设置成英文，在设置里面就会出现 computer use，设置完后你就可以享受 Gemini 版“skydive”了，这个还是免费的，不像 ChatGPT 有时间限制，还只能是 pro 才能使用。",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-18T11:56:55.124439+00:00",
+      "source": "telegram"
     }
   ],
-  "last_update": "2026-12-18T05:44:12.869094+00:00",
-  "total_fetched": 175
+  "last_update": "2026-12-18T11:56:55.124712+00:00",
+  "total_fetched": 176
 }
