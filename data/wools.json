@@ -2323,8 +2323,49 @@
       "likes": 0,
       "created_at": "2026-12-19T11:28:03.569301+00:00",
       "source": "telegram"
+    },
+    {
+      "title": "今天拿下了0元5个GPT business席位，好舒嫩啊",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "Air Cyan 在 今天拿下了0元5个GPT business席位，好舒嫩啊 中发帖 从月初知道活动开始试了几个号都不行 今天随手一点就欧了，真舒服 [5942ca549581ffeafe47919f5050ace5] 看到下面这个页面的时候心都放肚子里了 [fd7873054786ff539e1a09b246d88411] 送了一个席位给朋友，剩下的想出了，市场价多少啊 🤔 这两天有时间写个速通全流程 😁",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-19T16:00:17.118293+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "十几条免费API线逐家实测：能调的、受限的、空池的",
+      "url": "",
+      "models": [
+        "Claude",
+        "Gemini",
+        "DeepSeek",
+        "Qwen"
+      ],
+      "urls": [],
+      "keys": [],
+      "description": "@Xyq659560 在 十几条免费API线逐家实测：能调的、受限的、空池的 中发帖 这一个月把手里的免费/公益模型线逐家实测了一遍，结论先行：模型列表有名字不等于能调，必须真发一请求验。 能直接调的： Gemini 免费层：Flash 系列每天20次、Flash-Lite每天500次，日常够用。注意免费层内容会被用于改进产品，敏感的别发。 Groq：gpt-oss-120b 约2秒返回，快枪手。免费档每分钟10次、每天100次。 OpenRouter 免费模型：锁 :free 后缀，个别上游经常429，换一个就好。 Runcomputer：两个真免费模型，Ember 和 DeepSeek F",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-19T16:00:17.118489+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "京东余额羊毛",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "@edgeo 在 京东余额羊毛 中发帖 [Screenshot_2026-12-19-23-39-18-953_com.jingdong.app.mall-edit] 分享给好友，让好友上传后。每天抽奖第一次2.8元京东余额。薅了一个多月了可以试试",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-19T16:00:17.118646+00:00",
+      "source": "telegram"
     }
   ],
-  "last_update": "2026-12-19T11:28:03.569525+00:00",
-  "total_fetched": 187
+  "last_update": "2026-12-19T16:00:17.118817+00:00",
+  "total_fetched": 190
 }
