@@ -2285,8 +2285,34 @@
       "likes": 0,
       "created_at": "2026-12-19T00:47:55.009369+00:00",
       "source": "telegram"
+    },
+    {
+      "title": "GPT免费版真是不经用，突然给了一个月免费PLUS",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "Song ( @BestSong ) 在 GPT免费版真是不经用，突然给了一个月免费PLUS 中发帖 [image] GPT居然给了一个月的免费PLUS",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-19T05:54:23.509848+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "Claude账号被封，佬友们有什么替代方案吗",
+      "url": "",
+      "models": [
+        "Claude"
+      ],
+      "urls": [],
+      "keys": [],
+      "description": "Ryan Yuan ( @tseshongfeeshur ) 在 Claude账号被封，佬友们有什么替代方案吗 中发帖 楼主一年前注册了一个 Claude 免费账户，之前一直很稳定，前几天突然被封，因此迫不得已考虑其他方案。 目前的备选方案有 正价第三方提供商的 Sonnet 5.5 API（&#036;2/&#036;10 /M tokens） 低价第三方中转站的 Sonnet 5.5 API（¥2.4/¥12 /M tokens） ChatGPT Plus 账户的 6.2 Sol &amp; 6.3 Astra（&#036;20/月） Google AI Pro 账户的 4 Neon &a",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-19T05:54:23.509979+00:00",
+      "source": "telegram"
     }
   ],
-  "last_update": "2026-12-19T00:47:55.009514+00:00",
-  "total_fetched": 184
+  "last_update": "2026-12-19T05:54:23.510120+00:00",
+  "total_fetched": 186
 }
