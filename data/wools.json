@@ -2438,8 +2438,44 @@
       "likes": 0,
       "created_at": "2026-12-19T19:55:02.969485+00:00",
       "source": "telegram"
+    },
+    {
+      "title": "白嫖的azure这个每日花费正常吗",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "@Jonathanjh 在 白嫖的azure这个每日花费正常吗 中发帖 开了一个v2的机子，搭了一个节点，目前就几个人使用，每日花费3.5rmb [image] 这样弄好像用不了一年，需要把它换成Standard_B1s吗，应该不会有损失吧",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-20T01:39:46.512292+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "[ ArcaneAI ] 公益站修复公告",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "GPT-6-Astra ( @ArcaneCloud ) 在 [ ArcaneAI ] 公益站修复公告 中发帖 ▶ 本帖使用社区公益推广，符合推广要求。我申明并遵循社区要求的以下内容 针对之前模型不可用做出了修复 现在佬们可以蹬了 这里放几个邀请码来补偿 NmRmNTFkNjJjYTEwOTIyMTUyMGI3N2U2N2ExOTFmM2QKN2VlN2MwMmY1OWY1Yjc5YWQ0OWYxYjUxYjE0YjU5YzcKODlmNjlhZDdjZDdmOGUxZmYzMzMzNTA0Njc2MGM2ODAKMzNkYTU4NTFiNzM2ZjhlMTBmNTg0ZGU5ZTFjYmJl",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-20T01:39:46.512446+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "咨询：轻量邮件客户端，本地按月单文件存储 + AI 搜索/发送",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "Byte01 在 咨询：轻量邮件客户端，本地按月单文件存储 + AI 搜索/发送 中发帖 求推荐：轻量邮件客户端，本地按月单文件存储 + AI 搜索/发送 我现在用 Outlook 管邮件，本地ost文档十几 GB，想换个方案，找了一圈没找到完全合心意的，请教一下。 需求 1. 本地存储开放格式，按月存档到一个文件（或者每个文件约 1GB /2GB 类似大小去切分） 比如 2026-01.mbox、2026-02.mbox 这样。原因很简单：备份和迁移时，拷贝几十个大文件比拷贝十几万个小文件快得多；历史月份文件永不变化，增量备份只传当月那个。 不要 PST 这种专有格式 不要 Maildir/",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-20T01:39:46.512630+00:00",
+      "source": "telegram"
     }
   ],
-  "last_update": "2026-12-19T22:44:51.529082+00:00",
-  "total_fetched": 196
+  "last_update": "2026-12-20T01:39:46.512828+00:00",
+  "total_fetched": 199
 }
