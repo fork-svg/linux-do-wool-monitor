@@ -2859,8 +2859,48 @@
       "likes": 0,
       "created_at": "2026-12-23T15:02:08.699605+00:00",
       "source": "telegram"
+    },
+    {
+      "title": "MegaSeek实测，每天一亿Token免费，但它说自己是Claude,测完发现有点猫腻……",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ ​​​​​​​​​​​ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤkkc ( @kkchandev ) 在 MegaSeek实测，每天一亿Token免费，但它说自己是Claude,测完发现有点猫腻…… 中发帖 [IMG_5120] [Blur ID] [image]",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-23T20:50:05.646965+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "Keenable每月10万次免费AI搜索额度，免绑卡实测可用",
+      "url": "",
+      "models": [
+        "Claude"
+      ],
+      "urls": [
+        "https://keenable.ai"
+      ],
+      "keys": [],
+      "description": "单引号 ( @DanYinHao ) 在 Keenable每月10万次免费AI搜索额度，免绑卡实测可用 中发帖 分享个刚实测的羊毛：Keenable，AI搜索API，每月10万次免费额度（官方标价&#036;4/千次，折合&#036;400/月），免绑卡，Google登录建Key就能用。 给AI联网搜索+抓网页正文的，X、GitHub、B站、知乎、Reddit都能抓干净正文。支持MCP，Claude Code/Codex/Cursor都能接。 注意：隐私邮箱注册只给1000次/月，用Gmail注册才是完整10万次。超量&#036;4/千次，不充值不会扣钱。 官网：https://keenabl",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-23T20:50:05.647172+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "莫名其妙第二只龟壳好了...",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "@huskar 在 莫名其妙第二只龟壳好了... 中发帖 从 &lt;span class=&quot;hashtag-icon-placeholder&quot;&gt;&lt;/span&gt;福利羊毛&lt;/span&gt; 到 &lt;span class=&quot;hashtag-icon-placeholder&quot;&gt;&lt;/span&gt;搞七捻三&lt;/span&gt;",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-23T20:50:05.647390+00:00",
+      "source": "telegram"
     }
   ],
-  "last_update": "2026-12-23T15:02:08.699750+00:00",
-  "total_fetched": 229
+  "last_update": "2026-12-23T20:50:05.647587+00:00",
+  "total_fetched": 232
 }
