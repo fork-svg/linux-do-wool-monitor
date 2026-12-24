@@ -2899,8 +2899,49 @@
       "likes": 0,
       "created_at": "2026-12-23T20:50:05.647390+00:00",
       "source": "telegram"
+    },
+    {
+      "title": "QQ音乐会员体验卡3天*7张",
+      "url": "",
+      "models": [],
+      "urls": [
+        "https://c6.y.qq.com/base/fcgi-bin/u?__=4y3uVHAdUbEf"
+      ],
+      "keys": [],
+      "description": "@z695532580 在 QQ音乐会员体验卡3天*7张 中发帖 何去何從i赠送你免费3天豪华绿钻会员卡 畅听VIP会员曲库，享受无损音质https://c6.y.qq.com/base/fcgi-bin/u?__=4y3uVHAdUbEf @QQ音乐",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-24T01:08:28.179582+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "【双旦福利】SevenAI 充值最高赠 7%｜新用户回帖领 &#036;7｜新增 GPT 63Ast",
+      "url": "",
+      "models": [
+        "Gemini",
+        "Deepseek"
+      ],
+      "urls": [],
+      "keys": [],
+      "description": "@SevenAI 在 【双旦福利】SevenAI 充值最高赠 7%｜新用户回帖领 &#036;7｜新增 GPT 63Astra 专用分组（0.1 倍率 / 85%+ 缓存） 中发帖 各位佬友双旦快乐！ 感谢大家一直以来的支持，趁着圣诞与元旦将至，SevenAI 给大家准备了一波实在的跨年回馈，同时全新上线了超低倍率专用分组，欢迎各位佬友来体验！ 双旦充值福利（12/24 - 1/1） 活动期间充值即享额外赠送，多充多送： 小额充值（单笔 &lt; 500）：赠送 5% 大额充值（单笔 ≥ 500）：赠送 7% 新用户专属福利 还没体验过的新佬友，前往之前的活动帖回帖即可 免费领取 &#036;",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-24T01:08:28.179808+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "mistral这是又送了一个月吗",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "酱油歼击机 ( @53343235 ) 在 mistral这是又送了一个月吗 中发帖 [40262.jpg] [40264.jpg] 忘记取消订阅了，但是突然收到一个账单，扣费0元，描述是1 €14.99 20.0% €14.99Vibe Pro - extra free month (100.00%)",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-24T01:08:28.179888+00:00",
+      "source": "telegram"
     }
   ],
-  "last_update": "2026-12-23T20:50:05.647587+00:00",
-  "total_fetched": 232
+  "last_update": "2026-12-24T01:08:28.180090+00:00",
+  "total_fetched": 235
 }
