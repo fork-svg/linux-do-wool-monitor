@@ -3090,8 +3090,32 @@
       "likes": 0,
       "created_at": "2026-12-24T20:46:12.067522+00:00",
       "source": "telegram"
+    },
+    {
+      "title": "【悲报】英伟达免费模型疑似大砍一刀，大参数量性能较高的都We&#39;ll Be Right Bac",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "行铮 ( @Sofiyyah ) 在 【悲报】英伟达免费模型疑似大砍一刀，大参数量性能较高的都We&#39;ll Be Right Back了 中发帖 [image] 目前出现这个遮罩的模型： nemotron-3-ultra-550b-a55b minimax-m3.1-flash kimi-k3.1-pro step-5-preview nemotron-3.5-bolt-e4b 当前还能用的通用模型（※是我觉得体验不错能胜任日常任务的）： inkling-2-small（※） nemotron-3.5-super-vl-120b-a12b （※） glm-5-3-flash（※） nem",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-25T01:03:09.350757+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "送一个月印度的chatgpt plus",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "珍珠奶茶 ( @tjx01 ) 在 送一个月印度的chatgpt plus 中发帖 节点和卡都有要求，有缘人拿去吧",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-25T01:03:09.351108+00:00",
+      "source": "telegram"
     }
   ],
-  "last_update": "2026-12-24T20:46:12.067579+00:00",
-  "total_fetched": 247
+  "last_update": "2026-12-25T01:03:09.351277+00:00",
+  "total_fetched": 249
 }
