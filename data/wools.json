@@ -3174,8 +3174,34 @@
       "likes": 0,
       "created_at": "2026-12-26T00:52:42.752300+00:00",
       "source": "telegram"
+    },
+    {
+      "title": "【Epic喜加一】《死亡循环》",
+      "url": "",
+      "models": [],
+      "urls": [
+        "https://store.epicgames.com/p/deathloop"
+      ],
+      "keys": [],
+      "description": "云游者 ( @Heying ) 在 【Epic喜加一】《死亡循环》 中发帖 Epic送了一款射击游戏《死亡循环》，原价200多，还是今天免费，感兴趣的佬友不要错过~ https://store.epicgames.com/p/deathloop 《死亡循环》是一款次世代第一人称射击游戏，由屡获殊荣的 Arkane 里昂开发。此工作室曾打造好评如潮的《Dishonored》系列。本游戏中，两名敌对刺客受困于黑礁岛神秘的时间循环，注定要永远重复同一天。",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-26T06:57:33.964320+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "送一个chatGPT TEAM 一个月",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "@lemoncat03 在 送一个chatGPT TEAM 一个月 中发帖 [image] ChatGPT",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-26T06:57:33.964702+00:00",
+      "source": "telegram"
     }
   ],
-  "last_update": "2026-12-26T00:52:42.752499+00:00",
-  "total_fetched": 254
+  "last_update": "2026-12-26T06:57:33.964761+00:00",
+  "total_fetched": 256
 }
