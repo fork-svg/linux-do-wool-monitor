@@ -3344,8 +3344,48 @@
       "likes": 0,
       "created_at": "2026-12-26T22:37:11.213119+00:00",
       "source": "telegram"
+    },
+    {
+      "title": "免费新加坡容器",
+      "url": "",
+      "models": [],
+      "urls": [
+        "https://me.solare.cc"
+      ],
+      "keys": [],
+      "description": "Jo ( @user1706 ) 在 免费新加坡容器 中发帖 分享个今天刚放位的免费新加坡容器：Solare Singapore 04（Oracle SG / 2.5G 内存 / 0 Sun） 正文 分享个刚发现的免费亚太资源，有需要的佬友可以去蹲一下： • 地址：https://me.solare.cc • 节点：Singapore 04（实测 Oracle 新加坡出口） • 配置：50% CPU / 2.5 GB RAM / 12.5 GB Disk（支持 Node.js） • 费用：0 Sun（免费永久档），免绑卡 • 小提示：名额掉得比较快，去晚了可能没了；只有一个公网端口，实测 UD",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-27T02:14:03.650606+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "这个域名羊毛怎么薅？门槛好高",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "@Gikenr 在 这个域名羊毛怎么薅？门槛好高 中发帖 [IMG_0023] 好像家宽的IP不行，燃尽了",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-27T02:14:03.650671+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "给佬友们分享两个免费API",
+      "url": "",
+      "models": [],
+      "urls": [
+        "https://openrouter.ai"
+      ],
+      "keys": [],
+      "description": "大雄 ( @7788 ) 在 给佬友们分享两个免费API 中发帖 佬友们好，刚领完实测能用，分享两个免费API，不带邀请链接，大家按需自取哈。 一、Vaaya：每天20万Token，GitHub满90天登录领，不绑卡。 链接：Free LLM API Key: 200,000 Tokens a Day, No Card · Vaaya 二、OpenRouter：每天50次免费模型，谷歌登录领，模型用 openrouter/free。 链接：https://openrouter.ai 写得不对的地方佬友们多包涵，也欢迎补充。",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-27T02:14:03.650816+00:00",
+      "source": "telegram"
     }
   ],
-  "last_update": "2026-12-26T22:37:11.213200+00:00",
-  "total_fetched": 268
+  "last_update": "2026-12-27T02:14:03.650888+00:00",
+  "total_fetched": 271
 }
