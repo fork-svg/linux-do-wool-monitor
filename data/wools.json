@@ -3434,8 +3434,70 @@
       "likes": 0,
       "created_at": "2026-12-27T16:27:46.153037+00:00",
       "source": "telegram"
+    },
+    {
+      "title": "分享两个拿AI水的小项目 (ur节点注册机 + opencode 免费模型反向代理)",
+      "url": "https://linux.do/t/topic/3271966",
+      "models": [],
+      "urls": [
+        "https://linux.do/t/topic/3271966"
+      ],
+      "keys": [],
+      "description": "Fland ( @Flan .d) 在 分享两个拿AI水的小项目 (ur节点注册机 + opencode 免费模型反向代理) 中发帖 第一个是无限注册代理, 这里参考了站内ff的一个帖子 (https://linux.do/t/topic/3271966) 第二个就是反代opencode免费模型的项目了，能搭配上面这个注册机使用，起因也是因为看到了这么一个帖子突然想去做的 (OpenCode 匿名免费额度今天是不是收紧了风控？) 由于我从头到尾都没看过一行代码, 所以不懂的也许问ai比我更清晰点 ( 第一次在L站发帖有不好的地方欢迎各位指正..",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-27T20:53:49.346974+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "bybit 大陆kyc 选台湾提示地区不符，选澳大利亚下卡了",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "Waitingfor 在 bybit 大陆kyc 选台湾提示地区不符，选澳大利亚下卡了 中发帖 从 &lt;span class=&quot;hashtag-icon-placeholder&quot;&gt;&lt;/span&gt;福利羊毛&lt;/span&gt; 到 &lt;span class=&quot;hashtag-icon-placeholder&quot;&gt;&lt;/span&gt;搞七捻三&lt;/span&gt;",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-27T20:53:49.347088+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "不知道是不是只有我的gpt额度很少",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "小小川 ( @user982 ) 在 不知道是不是只有我的gpt额度很少 中发帖 我薅了一个月的免费gpt，一个5h额度一般很快就蹬完了，然后试了一下纯文字版本用完一个5h额度，而我的gemini才用了百分之三十。这差距有点太大了",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-27T20:53:49.347156+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "站里没人发这个免费 cloud.run 域名吗",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "Megumin ( @nianshou ) 在 站里没人发这个免费 cloud.run 域名吗 中发帖 有 Google AI Pro/Ultra的个人号，在反重力 Remote模式里部署应用，能免费绑xxx.cloud.run子域名，不用绑卡。 帖子宣传的是10个，其实10个是免费应用数，每个自带 .run.app 地址。.cloud.run好域名每项目只能绑 5 个 [1000046745.jpg] [1000046747.jpg] [1000046749.jpg] [1000046748.jpg]",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-27T20:53:49.347312+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "说说你们都是怎么过甲骨文的",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "@xueccci 在 说说你们都是怎么过甲骨文的 中发帖 从 &lt;span class=&quot;hashtag-icon-placeholder&quot;&gt;&lt;/span&gt;福利羊毛&lt;/span&gt; 到 &lt;span class=&quot;hashtag-icon-placeholder&quot;&gt;&lt;/span&gt;搞七捻三&lt;/span&gt;",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-27T20:53:49.347408+00:00",
+      "source": "telegram"
     }
   ],
-  "last_update": "2026-12-27T16:27:46.153312+00:00",
-  "total_fetched": 275
+  "last_update": "2026-12-27T20:53:49.347462+00:00",
+  "total_fetched": 280
 }
