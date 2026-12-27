@@ -3420,8 +3420,22 @@
       "likes": 0,
       "created_at": "2026-12-27T09:11:17.057648+00:00",
       "source": "telegram"
+    },
+    {
+      "title": "EPIC喜+1 | 假日特卖第12款免费领取《纪念碑谷3》【仅24小时】【截止至12月29日0点】",
+      "url": "",
+      "models": [],
+      "urls": [
+        "https://store.epicgames.com/p/monument-valley-3-e8f642"
+      ],
+      "keys": [],
+      "description": "yamika ( @chaosniku ) 在 EPIC喜+1 | 假日特卖第12款免费领取《纪念碑谷3》【仅24小时】【截止至12月29日0点】 中发帖 [image] 领取链接: https://store.epicgames.com/p/monument-valley-3-e8f642 对应steam链接： 注：无领取区域限制 经典解密游戏，应该都听说过吧",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-27T16:27:46.153037+00:00",
+      "source": "telegram"
     }
   ],
-  "last_update": "2026-12-27T09:11:17.057714+00:00",
-  "total_fetched": 274
+  "last_update": "2026-12-27T16:27:46.153312+00:00",
+  "total_fetched": 275
 }
