@@ -3544,8 +3544,58 @@
       "likes": 0,
       "created_at": "2026-12-28T07:41:46.045419+00:00",
       "source": "telegram"
+    },
+    {
+      "title": "在线图书资源求问",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "阿虚 ( @Kyon ) 在 在线图书资源求问 中发帖 有没有佬知道哪里有在线、免费、可以用手机看出版图书的网站啊？有几本研究性书籍想看，比如怪诞行为学",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-28T18:30:50.125162+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "求佬友们帮忙找书《义亿》",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "葬送的哥布林 ( @dujiao ) 在 求佬友们帮忙找书《义亿》 中发帖 需要译者为林枫版的。zlibrary搜出来两个都是狩乃正宗版的，翻译质量很差",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-28T18:30:50.125259+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "不懂就问：gpt 学生认证复活啦？卖190？",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "Waitingfor 在 不懂就问：gpt 学生认证复活啦？卖190？ 中发帖 从 &lt;span class=&quot;hashtag-icon-placeholder&quot;&gt;&lt;/span&gt;福利羊毛&lt;/span&gt; 到 &lt;span class=&quot;hashtag-icon-placeholder&quot;&gt;&lt;/span&gt;搞七捻三&lt;/span&gt;",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-28T18:30:50.125371+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "德国沃达丰手机号领取2个月Google AI Pro + YouTube Premium",
+      "url": "",
+      "models": [
+        "Gemini"
+      ],
+      "urls": [],
+      "keys": [],
+      "description": "@qdyhgq 在 德国沃达丰手机号领取2个月Google AI Pro + YouTube Premium 中发帖 活动福利 · Google AI Pro：免费2个月，含 Gemini 高级 AI 功能、5TB 云存储及家庭共享，原价 €21.99/月。 · YouTube Premium：免费2个月，支持无广告观看、后台播放、离线下载及 YouTube Music，原价 €14.99/月。 领取条件 · 德国 Vodafone 手机号码 · 德国 IP 网络环境 · 未领取过相应优惠的 Google 账户（Gemini 或 YouTube 新用户） · 两项福利可同时领取 领取方式 打开",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-28T18:30:50.125511+00:00",
+      "source": "telegram"
     }
   ],
-  "last_update": "2026-12-28T07:41:46.045494+00:00",
-  "total_fetched": 284
+  "last_update": "2026-12-28T18:30:50.125691+00:00",
+  "total_fetched": 288
 }
