@@ -3594,8 +3594,58 @@
       "likes": 0,
       "created_at": "2026-12-28T18:30:50.125511+00:00",
       "source": "telegram"
+    },
+    {
+      "title": "过年第一次去老丈人家带啥礼物",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "@x-god 在 过年第一次去老丈人家带啥礼物 中发帖 今年过年准备去老丈人家，第一次去带点啥合适，跟女朋友还没结婚，老丈人山东的，有什么推荐的烟酒，我平时不抽烟，喝酒也比较随意，对烟酒的品质没研究过，买啥送礼一窍不通，给点经验，来个有经验的佬",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-29T02:08:51.976868+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "免费升杯券18张 12.29",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "珍珠奶茶 ( @tjx01 ) 在 免费升杯券18张 12.29 中发帖 1 美团会员送您饮品升杯券*1张，长按复制后打开 👉 美团APP​ 👈 领取→ http:// 💰 5hMTBmOWFjNzM 💰",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-29T02:08:51.977041+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "中国移动的话费小羊毛",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "小学生 ( @xiaoxuesheng9527 ) 在 中国移动的话费小羊毛 中发帖 [IMG_8873] 打开App，点击灵犀助手，他会自己弹出提示让你选，选第一个就好",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-29T02:08:51.977182+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "想请教各位佬，把 Muse / Grok Bot 这类 Personal Agent 做成 CLI ",
+      "url": "",
+      "models": [
+        "Gemini"
+      ],
+      "urls": [],
+      "keys": [],
+      "description": "PancrasLu ( @pancras ) 在 想请教各位佬，把 Muse / Grok Bot 这类 Personal Agent 做成 CLI 插件直接调用，有没有搞头？ 中发帖 如题，我最近搞一些多 Agent 的合作协作的插件。有个想法想拿出来听听大家的意见，看看合不合理。 最近我相信大家手上其实有不少 Personal Agent 的免费或订阅额度，比如 Muse 每个月有免费额度，还有 Grok bot、Gemini APP 这些。 但是我自己用下来觉得太烦了，还是有点太割裂了。 比如我在终端里面写东西，想让 Grok bot 先去调研一下，就得切换到 Grok bot 上说一句",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-29T02:08:51.977386+00:00",
+      "source": "telegram"
     }
   ],
-  "last_update": "2026-12-28T18:30:50.125691+00:00",
-  "total_fetched": 288
+  "last_update": "2026-12-29T02:08:51.977648+00:00",
+  "total_fetched": 292
 }
