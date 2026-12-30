@@ -3814,8 +3814,22 @@
       "likes": 0,
       "created_at": "2026-12-30T11:31:54.382323+00:00",
       "source": "telegram"
+    },
+    {
+      "title": "「科学上网」Shadowrocket小火箭/clash 规则分享（claude，muse，tg推送，",
+      "url": "",
+      "models": [
+        "claude"
+      ],
+      "urls": [],
+      "keys": [],
+      "description": "白羽 ( @baiyu0119 ) 在 「科学上网」Shadowrocket小火箭/clash 规则分享（claude，muse，tg推送，siri解锁） 中发帖 本帖使用社区开源推广，符合推广要求。我申明并遵循社区要求的以下内容： 我的帖子已经打上 &lt;span class=&quot;hashtag-icon-placeholder&quot;&gt;&lt;/span&gt;开源推广&lt;/span&gt; 标签： 是 我的开源项目完整开源，无未开源部分： 是 我的开源项目已链接认可 LINUX DO 社区： 是 我帖子内的项目介绍，AI生成、润色内容部分已截图发出： 是 以上选择",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-30T19:00:04.281512+00:00",
+      "source": "telegram"
     }
   ],
-  "last_update": "2026-12-30T11:31:54.382390+00:00",
-  "total_fetched": 306
+  "last_update": "2026-12-30T19:00:04.281794+00:00",
+  "total_fetched": 307
 }
