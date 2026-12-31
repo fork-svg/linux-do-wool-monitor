@@ -3892,8 +3892,20 @@
       "likes": 0,
       "created_at": "2026-12-31T07:01:59.561212+00:00",
       "source": "telegram"
+    },
+    {
+      "title": "wb国际版也发鸡蛋了",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "@meng2026 在 wb国际版也发鸡蛋了 中发帖 [image] ds glm hy 三大flash也跟上国内的步伐 ds4.1 glm5.3免费到14号",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-31T15:35:54.270884+00:00",
+      "source": "telegram"
     }
   ],
-  "last_update": "2026-12-31T07:01:59.561281+00:00",
-  "total_fetched": 312
+  "last_update": "2026-12-31T15:35:54.271296+00:00",
+  "total_fetched": 313
 }
