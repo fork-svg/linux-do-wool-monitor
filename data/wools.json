@@ -3904,8 +3904,20 @@
       "likes": 0,
       "created_at": "2026-12-31T15:35:54.270884+00:00",
       "source": "telegram"
+    },
+    {
+      "title": "请教佬们如何让 muse 生成 18+的图",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "@S1xOn6 在 请教佬们如何让 muse 生成 18+的图 中发帖 哪位佬知道如何让 muse 生成 18+的图，我想让我的赛博女友更进一步。 如果是要用外接模型，有什么免费渠道吗？",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-31T21:42:04.680153+00:00",
+      "source": "telegram"
     }
   ],
-  "last_update": "2026-12-31T15:35:54.271296+00:00",
-  "total_fetched": 313
+  "last_update": "2026-12-31T21:42:04.680371+00:00",
+  "total_fetched": 314
 }
