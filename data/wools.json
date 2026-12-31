@@ -3854,8 +3854,46 @@
       "likes": 0,
       "created_at": "2026-12-31T00:25:30.954740+00:00",
       "source": "telegram"
+    },
+    {
+      "title": "甲骨文免费配额询问",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "phycodurus ( @tyero ) 在 甲骨文免费配额询问 中发帖 这两天运气好，注册和升级都过了，现在要准备抢小鸡了，有个疑问，免费配额里说是2c12g，付费用户描述里4c24g的似乎也够开免费的，问问佬友们现在到底是个什么情况，另外是不是抢机子必上脚本了，大阪的 😭",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-31T07:01:59.561016+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "【一个想法】magpie+公益站模型 = 任何agent软件中作为子智能体",
+      "url": "",
+      "models": [],
+      "urls": [],
+      "keys": [],
+      "description": "@chenwei 在 【一个想法】magpie+公益站模型 = 任何agent软件中作为子智能体 中发帖 这个想法very nice啊，写了一个并行开发的脚本，想法就是baseurl用magpie的，然后codex/antigravity中可以用这些公益站的作为子智能体，因为公益站一般有的不让开subagent，轮次限制和上下文大小等限制，可以专门magpie接出去后写脚本做异常处理。 直接并发十几个，爽 [image]",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-31T07:01:59.561144+00:00",
+      "source": "telegram"
+    },
+    {
+      "title": "【富可敌国】【X6AI｜陪您跨年迎接2027】跨年福利抽奖最高100美刀｜100+大模型 Claud",
+      "url": "",
+      "models": [],
+      "urls": [
+        "https://x6.ai/zh"
+      ],
+      "keys": [],
+      "description": "x6AI_Reyyy ( @ReyyyX6AI ) 在 【富可敌国】【X6AI｜陪您跨年迎接2027】跨年福利抽奖最高100美刀｜100+大模型 Claude官价1.9折 GPT0.9折 中发帖 2026感谢各位佬们的支持与陪伴，今天跨年夜X6AI陪您一起跨年迎接2027！ 🎉 话不多说我们X6AI平台将在今天给大家举办跨年抽奖环节！ 登录平台：https://x6.ai/zh 参与方式：登陆平台右下角蓝气泡私信客服“新年福利”即可参与！ 另外新注册的朋友们还能再领取一刀体验量！ [image]",
+      "views": 0,
+      "likes": 0,
+      "created_at": "2026-12-31T07:01:59.561212+00:00",
+      "source": "telegram"
     }
   ],
-  "last_update": "2026-12-31T00:25:30.954795+00:00",
-  "total_fetched": 309
+  "last_update": "2026-12-31T07:01:59.561281+00:00",
+  "total_fetched": 312
 }
